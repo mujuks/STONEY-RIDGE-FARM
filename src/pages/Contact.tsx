@@ -1,7 +1,8 @@
-import { ArrowUpRight, Clock, MapPin, Navigation, Phone } from "lucide-react";
+import { ArrowUpRight, Clock, Mail, MapPin, Navigation, Phone } from "lucide-react";
 import {
   buildWhatsAppLink,
   CONTACT,
+  CONTACT_EMAIL,
   CONTACT_PAGE,
   FARM_LOCATION,
   navLabel,
@@ -13,6 +14,7 @@ import { accentTitle } from "../components/SectionHead";
 
 const CARDS = [
   { icon: Phone, label: CONTACT_PAGE.cards[0].label, value: CONTACT.phone, href: `tel:+${WHATSAPP_NUMBER}` },
+  { icon: Mail, label: "Email", value: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}` },
   { icon: MapPin, label: CONTACT_PAGE.cards[1].label, value: CONTACT.location, href: FARM_LOCATION.viewUrl },
   { icon: Clock, label: CONTACT_PAGE.cards[2].label, value: CONTACT.hours, href: "" },
 ];
