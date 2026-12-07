@@ -177,9 +177,9 @@ export const FOOTER_LINKS: NavLink[] = [
 /* ---------- hero ---------- */
 
 export const HERO = {
-  image: "/products/pomegranates.jpg",
+  image: "/images/HOME Page.jpeg",
   imageAlt:
-    "Ripe red pomegranates hanging from a tree branch, one split open to show its jewel-red seeds",
+    "Yellow beehives hanging from a tree on the farm, with a green-roofed barn and garden beds in the background",
   eyebrow: "Rooted in nature · Established 2026",
   titleLine1: "Good things",
   titleLine2: "grow",
